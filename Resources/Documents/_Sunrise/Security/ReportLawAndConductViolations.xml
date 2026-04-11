@@ -1,23 +1,23 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa {corpString}/СБ-КОД[/bold]
-[head=3]Relatório sobre violações da Lei de Proteção ao Consumidor e da Lei de Segurança Pública.[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/СБ-КОД[/bold]
+[head=3]Отчет о нарушениях КЗ и СРП[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
- Compilador do documento:
- Posição do compilador:
+ Составитель документа:
+ Должность составителя:
 
 
-1) O(A) funcionário(a) (nome e sobrenome do(a) funcionário(a)), ocupando o cargo de (cargo do(a) funcionário(a)), cometeu as seguintes infrações:
+1) Сотрудник, (имя и фамилия сотрудника), в должности (должность сотрудника) совершил следующие нарушения:
 
-Pontos PSA: (número do ponto) ponto de proibição/permissão/obrigação
+Пункты СРП: (номер пункта) пункт запрета/дозволений/обязанностей
 
-Cláusulas do Contrato: (número da cláusula do Contrato)
+Пункты КЗ: (номер статьи КЗ)
 
-Pena aplicada: (tempo de prisão)/brigada permanente/não aplicada devido a (motivo da ausência de pena).
+Выданное наказание: (время заключения)/перманентный бриг/не выдано по причине (причина отсутствия наказания).
 
-Situação do funcionário no momento da elaboração do documento: preso/libertado devido a (motivo da libertação)/fugiu/não está preso
+Статус сотрудника на момент составления документа: заключен/освобожден по причине (причина освобождения)/сбежал/не заключен
 
 
 2)
@@ -25,6 +25,6 @@ Situação do funcionário no momento da elaboração do documento: preso/libert
 .
 
 
- [italic]Lugar para carimbo[/italic]
+ [italic]Место для печатей[/italic]
 
 </Document>

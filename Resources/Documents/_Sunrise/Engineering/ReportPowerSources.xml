@@ -1,16 +1,16 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/ИНЖ-КОД[/bold]
-[head=3]Relatório sobre fontes de energia utilizadas[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/ИНЖ-КОД[/bold]
+[head=3]Отчет об используемых источниках питания[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
- Autor do documento:
-Cargo do autor do documento: Engenheiro Sênior
+ Составитель документа:
+ Должность составителя: Старший инженер
 
-1) (Nome da fonte) na quantidade de: (número de fontes) unidades.
+1) (название источника) в размере: (количество источников) единиц.
 
-Potência total gerada: (número) kW
+Общая вырабатываемая мощность: (число) кВт
 
 
 2)
@@ -19,6 +19,6 @@ Potência total gerada: (número) kW
 
 .
 
- [italic]Lugar para carimbo[/italic]
+ [italic]Место для печатей[/italic]
 
 </Document>

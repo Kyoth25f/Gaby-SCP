@@ -1,24 +1,24 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa {corpString}/SB[/bold]
-[head=3]Relatório de investigação[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/СБ[/bold]
+[head=3]Отчет о расследовании[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
- Compilador do documento:
- Posição do compilador:
+ Составитель документа:
+ Должность составителя:
 
-Evidências, materiais da evidências:
+Улики, вещдоки:
 
-Suspeito(-s):
+Подозреваемый(-ые):
 
-Entrevistado(-e) testemunha(-E):
+Опрошенный(-е) свидетель(-и):
 
-Breve descrição da investigação realizada:
+Краткое описание проведённого расследования:
 
-O caso pode ser encerrado devido a (divulgação/impossibilidade de investigação adicional)..
+Дело может быть закрыто в связи с (раскрытием/невозможностью дальнейшего расследования).
 
 
- [italic]Lugar para carimbo[/italic]
+ [italic]Место для печатей[/italic]
 
 </Document>

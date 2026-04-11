@@ -1,15 +1,15 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa SND/obstetra-COM[/bold]
-[head=2]Nota sobre o início das hostilidades[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма СНД/КОМ-ОВ[/bold]
+[head=2]Заметка о начале военных действий[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Indicativo de chamada do agente:
+Позывной Агента:
 
-Ratos corporativos desrespeitosos {corpString}! O Sindicato anuncia oficialmente o início de uma ação militar contra você, bem como o início de uma operação para exterminá-lo.
-Motivo da apresentação da nota:
+Неуважаемые корпоративные крысы {corpString}! Синдикат официально объявляет о начале военных действий с вами, а также о начале операции по вашему истреблению.
+Причина предъявления ноты:
 
-[italic]Lugar para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

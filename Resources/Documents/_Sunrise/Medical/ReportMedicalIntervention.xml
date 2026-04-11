@@ -1,20 +1,20 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/DP-MED[/bold]
-[head=2]Relatório de intervenção médica[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/МЕД-КОД[/bold]
+[head=2]Отчет об медицинском вмешательстве[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
-
-
-Os seguintes resultados foram alcançados durante a intervenção médica:
-(resultados da intervenção médica)
+Составитель документа:
+Должность составителя:
 
 
-Conclusões obtidas como resultado da intervenção médica: (conclusões da intervenção médica)
+В ходе медицинского вмешательства были достигнуты следующие результаты
+(результаты медицинского вмешательства)
 
-[italic]Lugar para carimbo[/italic]
+
+Выводы, сделанные в результате медицинского вмешательства: (выводы медицинского вмешательства)
+
+[italic]Место для печатей[/italic]
 
 </Document>

@@ -1,17 +1,17 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/ano-Comitê Central[/bold]
-[head=3]Pedido de privação de proteção legal[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/ЮР-ЦК[/bold]
+[head=3]Запрос о лишении юридической защиты[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
-
-
-Eu, (nome e sobrenome), na posição de (cargo completo), solicito que o(a) funcionário(a) (nome e sobrenome), na posição de (cargo completo), seja privado(a) de imunidade legal, pelo seguinte motivo: (o próprio motivo)
+Составитель документа:
+Должность составителя:
 
 
-[italic]Lugar para carimbo[/italic]
+Я, (имя и фамилия), в должности (полное наименование должности), прошу лишить юридической неприкосновенности сотрудника (имя и фамилия) в должности (полное наименование должности), по причине: (сама причина)
+
+
+[italic]Место для печатей[/italic]
 
 </Document>

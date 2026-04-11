@@ -1,79 +1,79 @@
 server-ban-string-infinity = Para sempre
 server-ban-no-name = Não encontrado. ({ $hwid })
 server-time-ban = 
-    banimento temporária de { $mins } { $mins -> 
-    [one] minuto
-    [few] minutos
-   *[other] horas
+    Временный бан на { $mins } { $mins -> 
+    [one] минуту
+    [few] минуты
+   *[other] минут
  }.
-server-perma-ban = banimento permanente.
+server-perma-ban = Proibição permanente.
 server-role-ban = 
-    banimento temporária de trabalho em { $mins } { $mins -> 
-    [one] minuto
-    [few] minutos
-   *[other] horas
+    Временный джоб-бан на { $mins } { $mins -> 
+    [one] минуту
+    [few] минуты
+   *[other] минут
  }.
-server-perma-role-ban = banimento permanente de cargo.
+server-perma-role-ban = Proibição permanente de empregos.
 server-time-ban-string = 
-    > **Administrador**
-    > **nome do(a) admin:** ``{ $adminName }``
-    > **discord:** { $adminLink }
+    > **Администратор**
+    > **Логин:** ``{ $adminName }``
+    > **Дискорд:** { $adminLink }
     
-    > **miliante**
-    > **nome da conta:** ``{ $targetName }``
-    > **discord:** { $targetLink }
+    > **Нарушитель**
+    > **Логин:** ``{ $targetName }``
+    > **Дискорд:** { $targetLink }
     
-    > **Publicado:** { $TimeNow }
-    > **Irá expirar:** { $expiresString }
+    > **Выдан:** { $TimeNow }
+    > **Истечёт:** { $expiresString }
     
-    > **motivo:** { $reason }
+    > **Причина:** { $reason }
     
-    > **Nível de gravidade:** { $severity }
-server-ban-footer = { $server } | partida: #{ $round }
+    > **Уровень тяжести:** { $severity }
+server-ban-footer = { $server } | Redondo: #{ $round }
 server-perma-ban-string = 
-    > **Administrador**
-    > **nome do(a) admin:** ``{ $adminName }``
-    > **discord:** { $adminLink }
+    > **Администратор**
+    > **Логин:** ``{ $adminName }``
+    > **Дискорд:** { $adminLink }
     
-    > **miliante**
-    > **nome da conta:** ``{ $targetName }``
-    > **discord:** { $targetLink }
+    > **Нарушитель**
+    > **Логин:** ``{ $targetName }``
+    > **Дискорд:** { $targetLink }
     
-    > **Publicado:** { $TimeNow }
+    > **Выдан:** { $TimeNow }
     
-    > **motivo:** { $reason }
+    > **Причина:** { $reason }
     
-    > **Nível de gravidade:** { $severity }
+    > **Уровень тяжести:** { $severity }
 server-role-ban-string = 
-    > **Administrador**
-    > **nome do(a) admin :** ``{ $adminName }``
-    > **discord:** { $adminLink }
+    > **Администратор**
+    > **Логин:** ``{ $adminName }``
+    > **Дискорд:** { $adminLink }
     
-    > **miliante**
-    > **nome da conta:** ``{ $targetName }``
-    > **discord:** { $targetLink }
+    > **Нарушитель**
+    > **Логин:** ``{ $targetName }``
+    > **Дискорд:** { $targetLink }
     
-    > **Publicado:** { $TimeNow }
-    > **Irá expirar:** { $expiresString }
+    > **Выдан:** { $TimeNow }
+    > **Истечёт:** { $expiresString }
     
-    > **Funções/cargos:** { $roles }
+    > **Роли:** { $roles }
     
-    > **motivo:** { $reason }
+    > **Причина:** { $reason }
     
-    > **Nível de gravidade:** { $severity }
+    > **Уровень тяжести:** { $severity }
 server-perma-role-ban-string = 
-    > **Administrador**
-    > **nome do(a) admin:** ``{ $adminName }``
-    > **discord:** { $adminLink }
+    > **Администратор**
+    > **Логин:** ``{ $adminName }``
+    > **Дискорд:** { $adminLink }
     
-    > **miliante**
-    > **conta:** ``{ $targetName }``
-    > **discord:** ``{ $targetLink }``
+    > **Нарушитель**
+    > **Логин:** ``{ $targetName }``
+    > **Дискорд:** ``{ $targetLink }``
     
-    > **Publicado:** { $TimeNow }
+    > **Выдан:** { $TimeNow }
     
-    > **Funções/cargos:** { $roles }
+    > **Роли:** { $roles }
     
-    > **motivo:** { $reason }
+    > **Причина:** { $reason }
     
-    > **nivel da gravidade:** { $severity }
+    > **Уровень тяжести:** { $severity }

@@ -1,23 +1,23 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa {corpString}/DP-SRV[/bold]
-[head=2]Cardápio do bar[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/СРВ-ПД[/bold]
+[head=2]Меню бара[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
-
-
-
-Variedade de refrigerantes:
+Составитель документа:
+Должность составителя:
 
 
-Variedade de bebidas alcoólicas:
+
+Ассортимент безалкогольных напитков:
 
 
-Bebidas especiais para os hóspedes e funcionários da estação.:
+Ассортимент алкогольных напитков:
 
-[italic]Lugar para carimbo[/italic]
+
+Особые напитки для гостей и сотрудников станции:
+
+[italic]Место для печатей[/italic]
 
 </Document>

@@ -1,19 +1,19 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa {corpString}/CÓDIGO-SB[/bold]
-[head=3]Informações sobre os detidos durante o turno.[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/СБ-КОД[/bold]
+[head=3]Информация о задержанных за смену[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
- Compilador do documento:
- Posição do compilador:
+ Составитель документа:
+ Должность составителя:
 
 
-1) Um funcionário, (nome e sobrenome do funcionário), no cargo de (cargo do funcionário), foi preso pelas seguintes ações: (Descrição das ações)
+1) Сотрудник, (имя и фамилия сотрудника), в должности (должность сотрудника) был задержан за следующие действия: (Описание действий)
 
-Duração da pena de prisão: (tempo de prisão)/permanente
+срок заключения: (время заключения)/перманентное
 
-Artigos do Código do Trabalho violados: (número do artigo)
+Нарушенные статьи КЗ: (номер статьи)
 
 
 2)
@@ -21,6 +21,6 @@ Artigos do Código do Trabalho violados: (número do artigo)
 
 .
 
- [italic]Lugar para carimbo[/italic]
+ [italic]Место для печатей[/italic]
 
 </Document>

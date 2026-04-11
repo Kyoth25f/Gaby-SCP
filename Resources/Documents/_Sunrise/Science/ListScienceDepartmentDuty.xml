@@ -1,20 +1,20 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa {corpString}/P-D[/bold]
-[head=3]Lista de Deveres do Departamento de Pesquisa[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/НИО[/bold]
+[head=3]Список дежурства научно-исследовательского отдела[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
+Составитель документа:
+Должность составителя:
 
 
-Anomalística: (Nomes de funcionários)
+Аномалистика: (Имена сотрудников)
 
-Xenoarqueologia: (Nomes de funcionários)
+Ксеноархеология: (Имена сотрудников)
 
-Solicitações de estação: (Nomes de funcionários)
+Запросы станции: (Имена сотрудников)
 
-[italic]Lugar para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

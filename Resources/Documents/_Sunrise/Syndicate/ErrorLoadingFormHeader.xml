@@ -1,14 +1,14 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa SND/COM[/bold]
-[head=2]Nome do documento[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма СНД/КОМ-С[/bold]
+[head=2]Наименование документа[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Indicativo de chamada do agente:
+Позывной Агента:
 
-O conteúdo completo do documento, com todas as informações e descrições necessárias.
+Полное содержание документа со всей необходимой информацией и описанием
 
-[italic]Lugar para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

@@ -1,26 +1,26 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/CC[/bold]
-[head=2]Relatório da Reunião de Chefes[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/КОМ[/bold]
+[head=2]Отчет о Собрании Глав[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
+Составитель документа:
+Должность составителя:
 
-Motivo da convocação da Assembleia de Chefes:
-Formulação da questão dirigida aos Chefes:
-Número de votos "A favor":
-Eleitores "A favor":
+Причина созыва Собрания Глав:
+Формулировка поставленного перед Главами вопроса:
+Количество голосов «За»:
+Проголосовавшие «За»:
 
-Número de votos "Contra":
-Eleitores "Contra":
+Количество голосов «Против»:
+Проголосовавшие «Против»:
 
-Número de abstenções na votação:
-Aqueles que se abstiveram de votar:
+Количество воздержавшихся от голосования:
+Воздержавшиеся от голосования:
 
-Decisão da Assembleia de Chefes:
+Решение Собрания Глав:
 
-[italic]Lugar para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

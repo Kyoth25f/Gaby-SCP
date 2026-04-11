@@ -1,12 +1,12 @@
 paper-generic-scp-header =
     ​
     ​[head=1]SCP[/head]
-    ​[bold]Segurar. Conter. Preservar.[/bold]
+    ​[bold]Обезопасить. Удержать. Сохранить.[/bold]
     ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
-    ​[head=3]SISTEMA DE ALERTA AUTOMÁTICO[/head]
+    ​[head=3]АВТОМАТИЧЕСКАЯ СИСТЕМА ОПОВЕЩЕНИЯ[/head]
     ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
 paper-generic-scp-bottom =
     ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    ​[italic]Lugar para carimbo[/italic]
+    ​[italic]Место для печатей[/italic]
     ​
     ​

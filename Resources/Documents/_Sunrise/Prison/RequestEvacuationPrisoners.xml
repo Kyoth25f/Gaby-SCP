@@ -1,20 +1,20 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa {corpString}/CÓDIGO-CPC[/bold]
-[head=2]Solicitação de evacuação de prisioneiros e pessoal para a delegacia.[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/КТК-КОД[/bold]
+[head=2]Запрос на эвакуацию заключённых и персонал на станцию[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
+Составитель документа:
+Должность составителя:
 
 
-Motivo do pedido:
+Причина запроса:
 
-Nível de ameaça:
+Уровень угрозы:
 
-O estado da prisão:
+Состояние космической тюрьмы:
 
-[italic]Lugar para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

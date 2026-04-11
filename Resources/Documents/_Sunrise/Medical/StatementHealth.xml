@@ -1,24 +1,24 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/DP-MED[/bold]
-[head=2]Relatório de saúde[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/МЕД[/bold]
+[head=2]Заключение о состоянии здоровья[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
+Составитель документа:
+Должность составителя:
 
-O paciente (NOME COMPLETO), cargo (cargo completo), foi encaminhado para exame médico devido a (motivo do exame). Foi realizado um exame completo e os testes e análises necessários foram conduzidos.
-Membros da Comissão Médica:
-(Nome completo do médico, cargo completo ou especialidade)
-Condição do Paciente na Admissão:
+Пациент (ПОЛНОЕ ИМЯ), в должности (полное наименование должности), был направлен на медицинское обследование в связи с (причина прохождения обследования). Был произведён полный осмотр пациента, проведены необходимые исследования и анализы.
+Состав врачебной комиссии:
+(ФИО врача, полное наименование должности или специализации)
+Состояние пациента при поступлении:
 
-Diagnóstico:
+Поставленный диагноз:
 
-O estado psicológico do paciente:
+Психологическое состояние пациента:
 
-Tratamento fornecido durante a hospitalização:
+Оказанное лечение в ходе госпитализации:
 
-[italic]Lugar para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

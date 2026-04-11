@@ -1,16 +1,16 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa SND/COM-COM[/bold]
-[head=2]Acordo comercial[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма СНД/КОМ-С[/bold]
+[head=2]Деловая сделка[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Indicativo de chamada do agente:
+Позывной агента:
 
-O Sindicato gentilmente se oferece para intermediar um acordo entre a emissora e o agente (indicativo de chamada do agente). A emissora deve:
+Синдикат любезно предлагает заключить сделку между станцией и агентом (позывной агента). Со стороны станции необходимо:
 
-Motivo para cumprir os termos do acordo:
+Причина выполнения условий сделки:
 
-[italic]Lugar para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

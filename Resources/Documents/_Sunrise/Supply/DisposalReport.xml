@@ -1,17 +1,16 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informação {corpString}/CÓDIGO-NSS[/bold]
-[head=2]Relatório de descarte[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/СНБ-КОД[/bold]
+[head=2]Отчет об утилизации[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
+Составитель документа:
+Должность составителя:
 
-O Departamento de Suprimentos realizou o descarte de objetos utilizando (método de descarte). Durante o descarte, foram encontrados itens e pertences valiosos, que foram encaminhados aos departamentos apropriados para utilização.
+Отделом Снабжения была произведена утилизация объектов при (метод утилизации). В ходе утилизации были обнаружены ценные предметы и вещи, ценные предметы были переданы в соответствующие отделы для их использования.
+Перечень найденных вещей:
 
-Lista de itens encontrados:
-
-[italic]Lugar para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

@@ -1,19 +1,19 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/DEP-MED[/bold]
-[head=2]Ordem de quarentena[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/МЕД-КОМ[/bold]
+[head=2]Приказ о карантине[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
-
-
-Eu, (nome completo), no cargo de (cargo completo), emito uma ordem declarando quarentena na estação. Nesse sentido, emito as seguintes instruções:
+Составитель документа:
+Должность составителя:
 
 
-(Lista de instruções)
+Я, (полное имя), в должности (полное название должности), ввожу приказ об объявление карантина на станции. В связи с этим я передаю следующие указания:
 
-[italic]Lugar para carimbo[/italic]
+
+(Список указаний)
+
+[italic]Место для печатей[/italic]
 
 </Document>

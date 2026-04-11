@@ -1,19 +1,20 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/IN[/bold]
-[head=3]Relatório da TEG[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/ИНЖ[/bold]
+[head=3]Отчет о техническом состоянии[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
- Compilador do documento:
- Posição do compilador:
+ Составитель документа:
+ Должность составителя:
 
- Foi realizada uma verificação de (nome do sistema ou objeto), os resultados foram analisados ​​e foi conduzida uma análise das causas da operação instável do objeto.
-Causa da falha do objeto:
- Danos detectados no objeto:
+ Была произведена проверка (название системы или объекта), результаты проверки были проанализированы, был проведён анализ причин возникновения нестабильной работы объекта.
+ Причина поломки объекта:
 
- Reparos concluídos nas instalações:
+ Выявленные повреждения объекта:
 
- [italic]Lugar para carimbo[/italic]
+ Произведённый ремонт объекта:
+
+ [italic]Место для печатей[/italic]
 
 </Document>

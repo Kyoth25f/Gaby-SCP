@@ -1,26 +1,26 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa {corpString}/P-D[/bold]
-[head=2]Relatório de experiência[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/НИО[/bold]
+[head=2]Отчет об эксперименте[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
+Составитель документа:
+Должность составителя:
 
-Descrição externa do objeto experimental:
+Внешнее описание объекта эксперимента:
 
-Experimentador(-s):
+Экспериментатор(-ы):
 
-Experimento nº...
-Descrição do experimento:
+Эксперимент №...
+Описание эксперимента:
 
-Resultado esperado:
+Ожидаемый результат:
 
-Equipamento utilizado:
+Используемое оборудование:
 
-Resultado real:
+Фактический результат:
 
-[italic]Lugar para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

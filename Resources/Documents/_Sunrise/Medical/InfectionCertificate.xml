@@ -1,29 +1,29 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/DP-MED[/bold]
-[head=2]Certificado de infecção[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/МЕД-ПД[/bold]
+[head=2]Свидетельство об инфекции[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
-
-
-origem do diagnóstico:
-
-Cargo do diretor:
+Составитель документа:
+Должность составителя:
 
 
-Nome do paciente:
+Постановитель диагноза:
 
-Posição do paciente:
-
-
-Diagnóstico:
-
-Situação atual: (Óbito/Vacinado/Em quarentena/Irrecuperável)
+Должность постановителя:
 
 
-[italic]Lugar para carimbo[/italic]
+Имя пациента:
+
+Должность пациента:
+
+
+Диагноз:
+
+Состояние на данный момент: (Мертв/Иммунизирован/Под карантином/Не отслеживается)
+
+
+[italic]Место для печатей[/italic]
 
 </Document>

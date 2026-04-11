@@ -1,17 +1,17 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/ЮР-КОД[/bold]
-[head=3]Solicitação de documentos[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/ЮР-КОД[/bold]
+[head=3]Запрос на предоставление документов[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Cargo do compilador: Agente de Assuntos Internos
+Составитель документа:
+Должность составителя: Агента Внутренних Дел
 
-Eu, (NOME COMPLETO), na qualidade de Agente de Assuntos Internos, solicito que me forneça uma cópia/original dos documentos para verificação do cumprimento da Lei das Sociedades Comerciais.:
+Я, (ПОЛНОЕ ИМЯ), в должности Агента Внутренних Дел, прошу предоставить для проверки соответствия Корпоративному Закону копию/оригинал документов:
 
-[italic]Fornecer a documentação solicitada por um representante do Departamento de Controle Interno da NanoTrasen Corporation é responsabilidade direta de qualquer funcionário da unidade.[/italic]
+[italic]Предоставление документации по запросу представителя Департамента внутреннего надзора корпорации НаноТрейзен является непосредственной обязанностью любого сотрудника на объекте.[/italic]
 
-[italic]lugar para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

@@ -1,17 +1,17 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/DP-MED[/bold]
-[head=2]Relatório sobre as drogas utilizadas durante o turno[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/МЕД-КОД[/bold]
+[head=2]Отчет об используемых за смену препаратах[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
+Составитель документа:
+Должность составителя:
 
 
-No turno, estação {stationName}, Os seguintes medicamentos são utilizados.:
+На смене, станции {stationName}, используются следующие препараты:
 
-1) (nome da droga)
+1) (название препарата)
 
 2)
 
@@ -19,6 +19,6 @@ No turno, estação {stationName}, Os seguintes medicamentos são utilizados.:
 
 .
 
-[italic]Lugar para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

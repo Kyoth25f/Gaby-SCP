@@ -1,31 +1,31 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa {corpString}/DP-SRV[/bold]
-[head=2]Cardápio do bar[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/СРВ-ПД[/bold]
+[head=2]Меню бара[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
-
-
-Lista de pratos preparados pela cozinha neste turno:
+Составитель документа:
+Должность составителя:
 
 
-Pratos quentes:
+Перечень изготавливаемых блюд кухней на эту смену:
 
 
-Pratos frios:
+Горячие блюда:
 
 
-Lanches:
+Холодные блюда:
 
 
-Sobremesas:
+Закуски:
 
 
-Pratos especiais para hóspedes e funcionários da estação:
+Десерты:
 
-[italic]Lugar para carimbo[/italic]
+
+Особые блюда для гостей и сотрудников станции:
+
+[italic]Место для печатей[/italic]
 
 </Document>

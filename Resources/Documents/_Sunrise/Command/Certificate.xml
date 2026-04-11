@@ -1,15 +1,15 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/COM[/bold]
-[head=2]Certificado[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/КОМ[/bold]
+[head=2]Грамота[/head]
 
-[italic]Tempo de iniciado turnos E data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilado por documento:
-Cargo compilador:
+Составитель документа:
+Должность составителя:
 
-(NOME COMPLETO), V trabalho (Nome completo da trabalho) premiado diploma para seguindo méritos:
+(ПОЛНОЕ ИМЯ), в должности (полное наименование должности) награждается грамотой за следующие заслуги:
 
-[italic]Lugar Para carimbo[/italic]
+[italic]Место для печатей[/italic]
 
 </Document>

@@ -1,25 +1,25 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/DP-MED[/bold]
-[head=2]Relatório de extração[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/МЕД[/bold]
+[head=2]Отчет об извлечении[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
-
-
-
-Após a realização de um procedimento médico para remover um objeto do corpo de um paciente, as seguintes conclusões podem ser tiradas::
-
-Descrição externa do objeto extraído: (caso se trate de um implante, é permitido omitir um alerta)
+Составитель документа:
+Должность составителя:
 
 
-Identidade presumida do objeto extraído: (implante ou alguma criatura)
 
-Informações adicionais: (travessão ou informações adicionais)
+После проведения медицинской процедуры об извлечении объекта из тела пациента можно сделать следующие выводы:
+
+Внешнее описание извлечённого объекта: (если имплант, то допускается оставить прочерк)
 
 
-[italic]Lugar para carimbo[/italic]
+Предположительная принадлежность извлечённого объекта: (имплант или какое-либо существо)
+
+Дополнительно: (прочерк или дополнительные сведения)
+
+
+[italic]Место для печатей[/italic]
 
 </Document>

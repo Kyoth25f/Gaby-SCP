@@ -1,24 +1,24 @@
 <Document>
-[bold]estalação: {stationName}[/bold]
-[bold]informa {corpString}/SB[/bold]
-[head=3]Relatório de extração[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/СБ[/bold]
+[head=3]Отчет об извлечении[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
- Compilador do documento:
- Cargo do compilador: Médico de brigada
-
-
-Após a realização de um procedimento médico para remover um objeto do corpo de um detento, as seguintes conclusões podem ser tiradas:
-
-Descrição externa do objeto extraído: (caso se trate de um implante, é permitido omitir um traço)
+ Составитель документа:
+ Должность составителя: Бригмедик
 
 
-Identidade presumida do objeto extraído: (implante ou alguma criatura)
+После проведения медицинской процедуры об извлечении объекта из тела задерженного можно сделать следующие выводы:
 
-Informações adicionais: (travessão ou informações adicionais)
+Внешнее описание извлечённого объекта: (если имплант, то допускается оставить прочерк)
 
 
- [italic]Lugar para carimbo[/italic]
+Предположительная принадлежность извлечённого объекта: (имплант или какое-либо существо)
+
+Дополнительно: (прочерк или дополнительные сведения)
+
+
+ [italic]Место для печатей[/italic]
 
 </Document>

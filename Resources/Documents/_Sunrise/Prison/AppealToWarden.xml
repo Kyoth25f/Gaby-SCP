@@ -1,20 +1,21 @@
 <Document>
-[bold]estação: {stationName}[/bold]
-[bold]forma {corpString}/DP-CPC[/bold]
-[head=2]Apelação ao Warden[/head]
+[bold]Станция: {stationName}[/bold]
+[bold]Форма {corpString}/ПД-КТК[/bold]
+[head=2]Обращение к начальнику тюрьмы[/head]
 
-[italic]Horário desde o início do turno e data: {timeString}[/italic]
+[italic]Время от начала смены и дата: {timeString}[/italic]
 
-Compilador do documento:
-Posição do compilador:
-
-
-Eu, (nome e sobrenome), no cargo de (cargo completo), solicito que (nome e sobrenome), no cargo de chefe da segurança da corporação, considere meu recurso.
-Conteúdo do recurso:
+Составитель документа:
+Должность составителя:
 
 
-Razões para escrevê-lo:
+Я, (имя и фамилия), в должности (полное наименование должности), прошу рассмотреть (имя и фамилия), в должности начальника космической тюрьмы корпорации моё обращение.
 
-[italic]Lugar para carimbo[/italic]
+Содержание обращения:
+
+
+Причины его написания:
+
+[italic]Место для печатей[/italic]
 
 </Document>
